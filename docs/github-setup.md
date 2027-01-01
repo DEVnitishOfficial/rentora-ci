@@ -9,4 +9,4 @@ Workflows alone do not block a bad merge. These settings do. Do this once per re
 5. Settings -> Actions: set the default token permission to read only.
 6. Install the CodeRabbit app from its website and select the Rentora repos.
 
-If a repo is private, other repos cannot use its workflows until you allow it in Settings -> Actions. CodeQL on a private repo generally needs a paid plan.
+If a repo is private, other repos cannot use its workflows until you allow it in Settings -> Actions. CodeQL on a private repo generally needs a paid plan, so `security.yaml` skips it there.

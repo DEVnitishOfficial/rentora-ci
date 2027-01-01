@@ -28,6 +28,8 @@ jobs:
 
   codeql:
     name: CodeQL (${{ matrix.language }})
+    # Free for public repos only, so it starts by itself when a repo goes public.
+    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:
